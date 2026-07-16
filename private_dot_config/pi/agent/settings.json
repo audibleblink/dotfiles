@@ -1,7 +1,7 @@
 {
 	"lastChangelogVersion": "0.80.2",
-	"defaultProvider": "anthropic",
-	"defaultModel": "claude-sonnet-5",
+	"defaultProvider": "openai-codex",
+	"defaultModel": "gpt-5.5",
 	"enableInstallTelemetry": false,
 	"doubleEscapeAction": "tree",
 	"defaultThinkingLevel": "off",
@@ -9,17 +9,19 @@
 	"enabledModels": [
 		"anthropic/claude-sonnet-5",
 		"anthropic/claude-opus-4-8",
-		"anthropic/claude-haiku-4-5"
+		"anthropic/claude-haiku-4-5",
+		"openai-codex/gpt-5.5"
 	],
 	"packages": [
 		"https://github.com/davebcn87/pi-autoresearch",
-		"https://github.com/audibleblink/pi-harness"
+		"https://github.com/audibleblink/pi-harness",
+		"https://github.com/DietrichGebert/ponytail"
 	],
 	"theme": "catppuccin-mocha",
 	"quietStartup": true,
 	"treeFilterMode": "default",
 	"hideThinkingBlock": false,
-	"stealthSkills": [
+	"autoSkills": [
 		"browser-use",
 		"context7",
 		"exa-search",
