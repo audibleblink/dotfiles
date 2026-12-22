@@ -1,3 +1,4 @@
+config-version = 2
 start-at-login = true
 after-startup-command = ['exec-and-forget borders' ]
 
